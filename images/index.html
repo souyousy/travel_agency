@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOROCCO</title>
+    <style>
+        /* GLOBAL CSS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 62.5%;
+        }
+
+        h1 {
+            font-size: 3.6rem;
+        }
+
+        h2 {
+            font-size: 4.8rem;
+            font-family: "Pacifico", cursive;
+
+        }
+
+        h3 {
+            font-size: 3rem;
+            font-weight: normal;
+            font-family: "Pacifico", cursive;
+
+        }
+
+        h4,
+        h5 {
+            font-size: 2.8rem;
+        }
+
+        li {
+            font-size: 2rem;
+        }
+
+        a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 2rem;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            background-image:url("ghaba.jpg");
+            animation: changeBackground 10s infinite alternate;
+        }
+
+        @keyframes changeBackground {
+            0% {
+                background-image: url("ghaba.jpg");
+            }
+            
+            50% {
+                background-image: url("philipp.jpg");
+            }
+            
+            100% {
+                background-image: url("desert.jpg");
+            }
+        }
+        
+
+        /* HEADER */
+
+        .main-head {
+            color: #000000;
+            
+        }
+
+        nav {
+            min-height: 10vh;
+            display: flex;
+            align-items: center;
+            width: 90%;
+            margin: auto;
+            padding: 2rem;
+            min-height: 10vh;
+        }
+
+        nav ul {
+            display: flex;
+            flex: 1 1 40rem;
+            justify-content: space-around;
+            align-items: center;
+            list-style: none;
+        }
+        
+        
+
+        ul li{
+            list-style-type: none;
+            display: inline-block;
+            transition: 0.7s all;
+        }
+        ul li:hover{
+            background-color: rgb(20, 188, 28);
+            padding: 10px;
+            border-radius: 30px  ;
+            
+        }
+        nav ul li a{
+            text-decoration: none;
+            color: #000000;
+            padding: 30px;
+            font-family: "Pacifico", cursive;
+            font-weight: bold;
+
+        }
+
+
+        #logo {
+            flex: 2 1 40rem;
+            font-family: "Pacifico", cursive;
+            font-weight: normal;
+        }
+        /* ... (Your existing header styles) */
+
+        nav ul ul {
+            display: none;
+            position: absolute;
+            top: 100%;
+            border-radius: 0 0 10px 10px;
+            }
+        .submenu:hover > ul {
+            display: block;
+            border-radius: 30px  ;
+            
+        }
+
+        .submenu {
+            position: relative;
+        }
+
+        .submenu a {
+            padding: 15px 30px;
+            font-size: 2rem;
+            text-decoration: none;
+        }
+
+        
+
+        .submenu ul {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+        }
+
+        .submenu ul li {
+            width: 100%;
+            float: none;
+            display: list-item;
+        }
+
+        .submenu ul a {
+            padding: 15px 30px;
+            color: #000000;
+            font-size: 2rem;
+            text-decoration: none;
+        }
+
+        .submenu:hover ul {
+            display: block;
+        }   
+        
+        /* HERO */
+        
+        .hero {
+            min-height: 90vh;
+   
+            background-size: cover;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero h3 {
+            padding: 4rem;
+        }
+
+        .lon {
+            padding: 2rem 6rem;
+            background: rgb(20, 97, 24);
+            color: #ffffff;
+            font-size: 1.8rem;
+            cursor: pointer;
+            border: none;
+            transition: background-color 0.7s ease;
+            border-radius: 30px  ;
+            font-family: "Pacifico", cursive;
+
+        }
+
+        .lon:hover {
+            background-color: rgb(159, 6, 6);
+        }
+
+        .animated-title {
+  text-align: center;
+  font-size: 40px;
+  color: #f80000;
+  animation: animateTitle 2s ease-in-out infinite alternate;
+        }
+                          /* Animation pour changer la couleur du texte */
+@keyframes animateTitle {
+  0% {
+    color: #a73434; /* Couleur initiale */
+    transform: scale(1); /* Échelle normale */
+  }
+  50% {
+    color: #029207; /* Nouvelle couleur */
+    transform: scale(1); /* Échelle agrandie */
+  }
+  100% {
+    color: #ff0000; /* Retour à la couleur initiale */
+    transform: scale(1); /* Retour à l'échelle normale */
+  }
+}
+
+
+
+
+
+
+    </style>
+</head>
+
+<body>
+
+    <header class="main-head">
+        <nav>
+            <h1 id="logo">MOROCCO</h1>
+            <ul>
+                <li class="submenu"><a href="index.html">Accueil</a>
+
+                <li class="submenu"><a href="places.html">Destinations</a>
+                    <ul class="submenu">
+                       
+                    </ul>
+                </li>
+                <li class="submenu"><a href="cuisine.html">Voyages</a>
+                    <ul class="submenu">
+                        <!-- <li><a href="test.html">Côtière </a></li>
+                        <li><a href="test.html">Du Rif</a></li>
+                        <li><a href="test.html">Sahara</a></li>
+                        <li><a href="test.html">Berbère</a></li> -->
+                    </ul>
+                <li class="submenu"><a href="culture.html">Activités</a></li>
+
+                <li class="submenu"><a href="Testinscription.php">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2 class="animated-title">Les meilleures destinations au maroc </h2>
+        <h3 class="animated-title">Le Maroc, terre de diversité et de charme, allie tradition et modernité avec une grâce captivante.</h3>
+        <button class="lon"><a href="places.html">Cliquez-ici</a></button>
+        </section>
+  
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
